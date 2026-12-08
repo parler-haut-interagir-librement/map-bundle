@@ -6,6 +6,17 @@ All notable changes to `phil/map-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.2-alpha - 2026-12-08
+
+### Security
+
+- Requires `phil/geo` 0.1.2-alpha, whose messages no longer name the IP address looked up; earlier versions are no
+  longer accepted.
+
+### Changed
+
+- Requires `phil/url` 0.1.6-alpha, released beside this version; earlier versions are no longer accepted.
+
 ## 0.2.1-alpha - 2026-12-01
 
 ### Security
