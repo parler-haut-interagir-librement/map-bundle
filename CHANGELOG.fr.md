@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=0569f474ed290faab2217353c994ce3a35db748743356b31e2730a3efcddb6d6 -->
+<!-- phil-dev source-sha256=2c8efbf604e2ef825f6250e3e51d14b3d89f6ea294c42e003b71fc4c4f50a5e1 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,15 @@ Tous les changements notables de `phil/map-bundle` sont consignés dans ce fichi
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.2.3-alpha - 2026-12-11
 
-La prochaine version est la 0.2.2-alpha.
+### Sécurité
+
+- Exige Symfony UX 3.9 (`symfony/stimulus-bundle`, `symfony/ux-leaflet-map`, `symfony/ux-map`,
+  `symfony/ux-twig-component`), pour son durcissement des requêtes auxquelles les composants répondent ; les versions
+  antérieures ne sont plus acceptées.
+
+## 0.2.2-alpha - 2026-12-08
 
 ### Sécurité
 
