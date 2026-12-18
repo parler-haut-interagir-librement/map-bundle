@@ -42,7 +42,7 @@ The list is drawn with the Item recipe of the PHIL UX kit, installed in the appl
 nothing is rendered from `vendor/`:
 
 ```sh
-php bin/console ux:install item --kit=github.com/parler-haut-interagir-librement/ux-kit
+php bin/console ux:install item --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
 ```
 
 The template calls it through `phil_map_kit('Item')`, under the components subdirectory of the `ux_toolkit`
@@ -59,4 +59,4 @@ configuration; in an environment where the Toolkit is not enabled, as production
 
 ## Requirements
 
-PHP 8.5 or later, Symfony 8.2 or later, Symfony UX Map 3.7 or later.
+PHP 8.5 or later, Symfony 8.2.2 or later, Symfony UX Map 3.7 or later.

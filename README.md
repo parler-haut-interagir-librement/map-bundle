@@ -32,6 +32,7 @@ bridge and decorates them through their events: it adds a Stimulus controller be
 | `ReservationBoothAvailability`: the states from `phil/reservation-bundle` | Implemented and tested |
 | `GdImageTiler` and `phil:map:tile-image`: large images cut into tiles with GD | Implemented and tested |
 | `Maps`, `MapView` and `phil_map()`: the maps and their lists, with the Item recipe of the kit | Implemented and tested |
+| Markers grouped when close, a search over the list, privacy zones left out | Implemented and tested; the controller's logic under Node |
 | The `map` controller: plans, archives and the classes of booths and areas | Implemented; pure module tested under Node, the controller driven in Chrome by the browser suite |
 | The Flex recipe: the bundle, the proxied tiles and the proxy's route | Written in `recipe/0.1`, for the recipes repository of PHIL |
 
@@ -54,7 +55,7 @@ bridge and decorates them through their events: it adds a Stimulus controller be
 
 ```sh
 composer require phil/map-bundle symfony/ux-leaflet-map
-php bin/console ux:install item --kit=github.com/parler-haut-interagir-librement/ux-kit
+php bin/console ux:install item --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
 ```
 
 ```yaml
@@ -77,9 +78,9 @@ $view = $maps->places('Our venues', [
 
 ## Requirements
 
-PHP 8.5 or later, Symfony 8.2, Symfony UX Map 3.7 and its Leaflet bridge, `phil/geo` and `phil/url`. For the controller,
-Stimulus 3 and AssetMapper; for the list, Symfony UX Twig Component and the Item recipe of the PHIL UX kit. For floor
-plans cut into tiles, PHP's GD extension; for the booths' states, `phil/reservation-bundle`.
+PHP 8.5 or later, Symfony 8.2.2, Symfony UX Map 3.7 and its Leaflet bridge, `phil/geo` and `phil/url`. For the
+controller, Stimulus 3 and AssetMapper; for the list, Symfony UX Twig Component and the Item recipe of the PHIL UX kit.
+For floor plans cut into tiles, PHP's GD extension; for the booths' states, `phil/reservation-bundle`.
 
 ## Contributing
 

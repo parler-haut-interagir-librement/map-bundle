@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=600d2c765f19a58e27694d4fc52d9b535a4d753927b8ebb681d0f128602c5ead -->
+<!-- phil-dev source-sha256=03da843709fbec24b691df0da7b2d424d7c22a5ffdb8d38afd5935a310c57b7f -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,35 @@
 Tous les changements notables de `phil/map-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.0-alpha - 2026-12-18
+
+### Ajouté
+
+- Une recherche au-dessus de chaque liste de plus d'une ligne, cachée jusqu'à ce que le contrôleur se connecte : elle
+  cache les lignes, et les marqueurs, qui ne contiennent pas tous les mots tapés, sans égard aux accents ni à la casse,
+  et son état dit combien sont montrées. `MapView` prend son libellé et son état comme derniers arguments, facultatifs,
+  `searchLabel` et `shownLabel`.
+- Les marqueurs proches à l'écran regroupés en un seul qui dit combien de lieux il tient et zoome sur eux quand on le
+  choisit, refaits à chaque zoom (`Maps::CLUSTER_PIXELS`, sous `extra.phil.cluster` de la carte).
+- `Maps::places()` et `Maps::neighbourhood()` prennent les `PrivacyZones` de phil/geo comme dernier argument, `zones` :
+  un lieu dans une zone n'est ni un marqueur ni une ligne, une position dans une zone n'est pas comptée.
+- Les messages `legend.search`, `legend.shown` et `cluster.places`, en anglais et en français.
+- Un test fonctionnel de la page telle que la reçoit un navigateur sans JavaScript : les listes entières, la recherche
+  cachée, aucune position de membre dans le quartier.
+
+### Modifié
+
+- `PrivacyGrid` calcule ses cellules avec le `CellGrid` de phil/geo, ce qui demande la prochaine version de phil/geo.
+- Les dépendances de développement prennent `phil/ux-kit-bundle`, le nouveau nom de `phil/ux-kit`, que les suggestions
+  nomment aussi.
+- Accepte `phil/url` 0.3, la version mineure qu'ouvre sa branche principale, ainsi que 0.2.
+- Exige `phil/geo` 0.2, la version mineure qui sort avec lui, et aucune plus ancienne.
+
+### Corrigé
+
+- Une cellule de la grille de vie privée qui commence à l'antiméridien a son coin ouest à -179.9999999 au lieu de -180,
+  que `Coordinates` changeait en 180 : son rectangle ne couvre plus toute la Terre.
 
 ## 0.2.4-alpha - 2026-12-16
 
