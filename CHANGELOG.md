@@ -6,6 +6,21 @@ All notable changes to `phil/map-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.4.0-alpha - 2026-12-26
+
+### Changed
+
+- **Break.** The bundle requires `phil/ux-kit-bundle` 0.11, whose bundle is to be registered, and names the recipes with
+  its `phil_ux_kit()`. The option `phil_map.kit_subdirectory`, the class `KitComponents` and
+  `phil_map_kit()` are gone: write `phil_ux_kit.components.subdirectory` in place of the option, and
+  `phil_ux_kit()` in place of `phil_map_kit()` in a template that replaces one of the bundle.
+- The recipes the templates call are declared in `composer.json`: the kit logs those the application has not installed,
+  with the commands that install them.
+
+### Fixed
+
+- The browser test serves `lib/legend.js`, which the controller imports since 0.3.0-alpha: its page did not start.
+
 ## 0.3.1-alpha - 2026-12-22
 
 ### Changed

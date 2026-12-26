@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=27ec577dd19ac1f5db8bc6a37f6b8fc41137b8b3335f1afbca13d6416400d89a -->
+<!-- phil-dev source-sha256=08b37522c872f584b5d442d683b316a968d2429d3e5bfde4a8887f9a60833df8 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,21 @@
 Tous les changements notables de `phil/map-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.4.0-alpha - 2026-12-26
+
+### Modifié
+
+- **Rupture.** Le bundle exige `phil/ux-kit-bundle` 0.11, dont le bundle est à enregistrer, et nomme les recettes par
+  son `phil_ux_kit()`. L'option `phil_map.kit_subdirectory`, la classe `KitComponents` et
+  `phil_map_kit()` disparaissent : écrivez `phil_ux_kit.components.subdirectory` à la place de l'option, et
+  `phil_ux_kit()` à la place de `phil_map_kit()` dans un gabarit qui remplace l'un de ceux du bundle.
+- Les recettes qu'appellent les gabarits sont déclarées dans `composer.json` : le kit journalise celles que
+  l'application n'a pas installées, avec les commandes qui les installent.
+
+### Corrigé
+
+- Le test navigateur sert `lib/legend.js`, que le contrôleur importe depuis la 0.3.0-alpha : sa page ne démarrait pas.
 
 ## 0.3.1-alpha - 2026-12-22
 
