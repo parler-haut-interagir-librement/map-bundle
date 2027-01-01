@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=5b48deff7a69f7206a0677c7d6c36ce1ab4dcac79c918e41073001719afd7793 -->
+<!-- phil-dev source-sha256=ca57f671b046e3f95a84451a40fdfbc8c9b2d1f34f436f4d15a58346503d6ac8 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,14 @@
 Tous les changements notables de `phil/map-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.4.2-alpha - 2027-01-01
+
+### Modifié
+
+- Les dépendances de développement prennent `phil/reservation-bundle` 0.3, sa dernière version de sécurité, et aucune
+  antérieure.
+- Refuse `phil/reservation-bundle` avant la 0.3, sa dernière version de sécurité, quand il est installé.
 
 ## 0.4.1-alpha - 2026-12-29
 

@@ -6,6 +6,13 @@ All notable changes to `phil/map-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.4.2-alpha - 2027-01-01
+
+### Changed
+
+- The development requirements take `phil/reservation-bundle` 0.3, its latest security release, and no earlier one.
+- Refuses `phil/reservation-bundle` before 0.3, its latest security release, when installed.
+
 ## 0.4.1-alpha - 2026-12-29
 
 ### Security
